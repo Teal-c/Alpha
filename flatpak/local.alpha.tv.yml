@@ -1,0 +1,167 @@
+# Alpha for Linux, with its own video player: the same one on every
+# distribution. Built by scripts/preparer-linux.sh, which replaces @TOOLS@
+# (Flutter and its packages) and @SOURCE@ (a copy of the application).
+id: local.alpha.tv
+runtime: org.freedesktop.Platform
+runtime-version: '26.08'
+sdk: org.freedesktop.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.@LLVM@
+command: alpha
+finish-args:
+  - --share=network
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --socket=pulseaudio
+  - --device=dri
+  # The screen stays on while something plays.
+  - --talk-name=org.freedesktop.ScreenSaver
+build-options:
+  libdir: /app/lib
+  # Nothing to remove afterwards, so no other tool for Ubuntu.
+  no-debuginfo: true
+  ldflags: -Wl,-s
+cleanup:
+  - /include
+  - /lib/pkgconfig
+  - /share/doc
+  - /share/man
+  - '*.la'
+  - '*.a'
+modules:
+  # Not the newest: it would ask for the latest drivers of NVIDIA.
+  - name: nv-codec-headers
+    buildsystem: simple
+    build-commands:
+      - make install PREFIX=/app
+    sources:
+      - type: git
+        url: https://github.com/FFmpeg/nv-codec-headers.git
+        tag: n12.2.72.0
+        commit: c69278340ab1d5559c7d7bf0edf615dc33ddbba7
+
+  # Only what reading takes: no encoder but for still pictures.
+  - name: ffmpeg
+    config-opts:
+      - --enable-shared
+      - --disable-static
+      - --disable-programs
+      - --disable-doc
+      - --disable-debug
+      - --disable-encoders
+      - --enable-encoder=png,mjpeg
+      - --enable-version3
+      - --enable-openssl
+      - --enable-libdav1d
+      - --enable-vaapi
+      - --enable-ffnvcodec
+      - --enable-nvdec
+    sources:
+      - type: git
+        url: https://git.ffmpeg.org/ffmpeg.git
+        tag: n9.0.3
+        commit: 76c070aa057b590b75343e848f8b98b03c496572
+
+  - name: libass
+    buildsystem: meson
+    config-opts:
+      - -Dtest=disabled
+      - -Ddefault_library=shared
+    sources:
+      - type: git
+        url: https://github.com/libass/libass.git
+        tag: 0.17.5
+        commit: 4a05d8127f525943ebf45fdc6497c9e665947f0d
+
+  - name: libplacebo
+    buildsystem: meson
+    config-opts:
+      - -Ddemos=false
+      - -Dtests=false
+      - -Dvulkan=disabled
+      - -Dopengl=enabled
+    sources:
+      - type: git
+        url: https://github.com/haasn/libplacebo.git
+        tag: v7.387.0
+        commit: 275f7dea27924cdd34ab2e6c20e448b6bc4fab65
+
+  # These two open the graphics card to the player, also outside Wayland.
+  - name: libdisplay-info
+    buildsystem: meson
+    sources:
+      - type: git
+        url: https://gitlab.freedesktop.org/emersion/libdisplay-info.git
+        tag: 0.4.0
+        commit: c67a3e9bedb05ab61c7443704a1a107e76254595
+
+  - name: libxpresent
+    sources:
+      - type: archive
+        url: https://www.x.org/releases/individual/lib/libXpresent-1.0.1.tar.xz
+        sha256: b964df9e5a066daa5e08d2dc82692c57ca27d00b8cc257e8e960c9f1cf26231b
+
+  # Subtitles written before UTF-8.
+  - name: uchardet
+    buildsystem: cmake-ninja
+    config-opts:
+      - -DBUILD_BINARY=OFF
+      - -DBUILD_STATIC=OFF
+      - -DCMAKE_POLICY_VERSION_MINIMUM=3.5
+    sources:
+      - type: git
+        url: https://gitlab.freedesktop.org/uchardet/uchardet.git
+        tag: v0.0.8
+        commit: ae6302a016088ad07177f86d417b20010053632b
+
+  - name: mpv
+    buildsystem: meson
+    config-opts:
+      - -Dlibmpv=true
+      - -Dcplayer=false
+      - -Dbuild-date=false
+      - -Dlua=disabled
+      - -Djavascript=disabled
+      - -Dmanpage-build=disabled
+      - -Dvulkan=disabled
+      # Said aloud when missing, rather than left out in silence.
+      - -Dvaapi-drm=enabled
+      - -Dvaapi-x11=enabled
+      - -Dvaapi-wayland=enabled
+      - -Dcuda-hwaccel=enabled
+      - -Dpulse=enabled
+      - -Duchardet=enabled
+    sources:
+      - type: git
+        url: https://github.com/mpv-player/mpv.git
+        tag: v0.42.0
+        commit: b0841e8c4d156b8403dc1876c4cbd9011eb583f3
+
+  - name: alpha
+    buildsystem: simple
+    build-options:
+      append-path: /usr/lib/sdk/@LLVM@/bin
+      prepend-ld-library-path: /usr/lib/sdk/@LLVM@/lib
+      build-args:
+        - --share=network
+        - --filesystem=@TOOLS@
+      env:
+        PUB_CACHE: @TOOLS@/pub-cache
+        FLUTTER_SUPPRESS_ANALYTICS: 'true'
+        CI: 'true'
+    build-commands:
+      - @TOOLS@/flutter/bin/flutter pub get
+      - >-
+        @TOOLS@/flutter/bin/flutter build linux --release --no-pub
+        @DEFINES@
+      - mkdir -p /app/alpha
+      - cp -r build/linux/x64/release/bundle/. /app/alpha/
+      - install -d /app/bin
+      - ln -s ../alpha/alpha /app/bin/alpha
+      - install -Dm644 -t /app/share/applications flatpak/local.alpha.tv.desktop
+      - install -Dm644 -t /app/share/metainfo flatpak/local.alpha.tv.metainfo.xml
+      - install -Dm644 flatpak/icone.svg /app/share/icons/hicolor/scalable/apps/local.alpha.tv.svg
+    sources:
+      - type: dir
+        path: @SOURCE@

@@ -1,0 +1,10 @@
+# Copier ce fichier en « publication.conf » (jamais dans git) et le remplir.
+
+# L'adresse de votre site : proposée à la première connexion, et utilisée pour
+# publier. Laissée vide, chacun tape l'adresse.
+SITE=https://alpha.exemple.org
+
+# Pour scripts/publier.sh : votre serveur, tel que « ssh » le connaît, et le
+# dossier des données du site sur ce serveur (DATA_DIR).
+SERVEUR=moi@alpha.exemple.org
+DOSSIER=/chemin/vers/site/data

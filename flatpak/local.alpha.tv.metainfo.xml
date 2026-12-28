@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>local.alpha.tv</id>
+  <name>Alpha</name>
+  <summary>Vos chaînes, vos films et vos séries</summary>
+  <developer id="local.alpha"><name>Les contributeurs d’Alpha</name></developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <description>
+    <p>Alpha lit les abonnements et les listes que vous ajoutez : chaînes en direct, guide, replay, films et séries. Aucune chaîne n’est fournie. Un compte Alpha est nécessaire.</p>
+  </description>
+  <launchable type="desktop-id">local.alpha.tv.desktop</launchable>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="@VERSION@" date="@DATE@"/>
+  </releases>
+</component>

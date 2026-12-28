@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "allow": ["Bash(bash .claude/skills/demarrer/etat.sh)"],
+    "deny": ["Read(./cles/**)"]
+  }
+}

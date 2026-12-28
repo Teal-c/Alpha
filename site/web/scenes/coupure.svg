@@ -1,0 +1,12 @@
+<svg class="scene coupure" viewBox="0 0 520 300" role="img" aria-label="En haut, le signal reçu a des trous. En bas, après Alpha, il est continu.">
+  <defs><clipPath id="c-all"><rect width="520" height="300" rx="14"/></clipPath>
+    <path id="c-wave" d="M-240 0q15-34 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0"/></defs>
+  <g clip-path="url(#c-all)">
+    <rect class="c-panel" width="520" height="300"/>
+    <text class="t-mid c-soft" x="28" y="42">Reçu</text>
+    <g transform="translate(0 92)"><g class="flow"><use href="#c-wave" class="c-stroke soft"/><g class="c-panel"><rect x="-150" y="-24" width="44" height="48"/><rect x="90" y="-24" width="44" height="48"/><rect x="330" y="-24" width="44" height="48"/></g></g></g>
+    <image class="spin" href="/symbole.svg" x="226" y="118" width="68" height="68"/>
+    <text class="t-mid" x="28" y="272">À l’écran</text>
+    <g transform="translate(0 222)"><g class="flow"><use href="#c-wave" class="c-stroke coral"/></g></g>
+  </g>
+</svg>

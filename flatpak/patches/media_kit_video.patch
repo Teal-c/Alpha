@@ -1,0 +1,112 @@
+The graphics card for the video on Linux, with Flutter 3.38 and later, whose
+context is no longer current on the thread of the plugins. For media_kit_video
+2.0.1; applied by scripts/construire-flatpak.sh to a copy.
+
+--- a/linux/texture_gl.cc
++++ b/linux/texture_gl.cc
+@@ -71,7 +71,7 @@
+   EGLSurface current_read = eglGetCurrentSurface(EGL_READ);
+   
+   // Clean up Flutter's texture (in Flutter's context)
+-  if (self->name != 0) {
++  if (self->name != 0 && current_context != EGL_NO_CONTEXT) {
+     glDeleteTextures(1, &self->name);
+     self->name = 0;
+   }
+@@ -101,7 +101,8 @@
+       }
+       
+       // Restore previous context
+-      eglMakeCurrent(current_display, current_draw, current_read, current_context);
++      eglMakeCurrent(current_context != EGL_NO_CONTEXT ? current_display : egl_display,
++                     current_draw, current_read, current_context);
+     }
+   }
+   
+@@ -240,9 +241,12 @@
+     // Render mpv frame to mpv's texture
+     mpv_opengl_fbo fbo{(gint32)self->fbo, required_width, required_height, 0};
+     int flip_y = 0;
++    // Flutter's thread must not wait for the time of the frame.
++    int block = 0;
+     mpv_render_param params[] = {
+         {MPV_RENDER_PARAM_OPENGL_FBO, &fbo},
+         {MPV_RENDER_PARAM_FLIP_Y, &flip_y},
++        {MPV_RENDER_PARAM_BLOCK_FOR_TARGET_TIME, &block},
+         {MPV_RENDER_PARAM_INVALID, NULL},
+     };
+     mpv_render_context_render(render_context, params);
+--- a/linux/video_output.cc
++++ b/linux/video_output.cc
+@@ -37,6 +37,26 @@
+ 
+ G_DEFINE_TYPE(VideoOutput, video_output, G_TYPE_OBJECT)
+ 
++/* Flutter now keeps its context on its own thread: nothing is current here.
++ * The same window system connection gives the very display that it uses, which
++ * is all that sharing an EGLImage takes. */
++static EGLDisplay video_output_find_display() {
++  GdkDisplay* display = gdk_display_get_default();
++  EGLDisplay found = EGL_NO_DISPLAY;
++  if (GDK_IS_WAYLAND_DISPLAY(display)) {
++    found = eglGetPlatformDisplayEXT(
++        EGL_PLATFORM_WAYLAND_EXT, gdk_wayland_display_get_wl_display(display),
++        NULL);
++  } else if (GDK_IS_X11_DISPLAY(display)) {
++    found = eglGetPlatformDisplayEXT(
++        EGL_PLATFORM_X11_EXT, gdk_x11_display_get_xdisplay(display), NULL);
++  }
++  if (found != EGL_NO_DISPLAY && !eglInitialize(found, NULL, NULL)) {
++    return EGL_NO_DISPLAY;
++  }
++  return found;
++}
++
+ static void video_output_dispose(GObject* object) {
+   VideoOutput* self = VIDEO_OUTPUT(object);
+   self->destroyed = TRUE;
+@@ -65,9 +85,11 @@
+       mpv_render_context_free(self->render_context);
+       self->render_context = NULL;
+       
+-      // Restore Flutter's context
++      // Restore Flutter's context, or leave none behind.
+       if (flutter_context != EGL_NO_CONTEXT) {
+         eglMakeCurrent(current_display, flutter_draw_surface, flutter_read_surface, flutter_context);
++      } else {
++        eglMakeCurrent(self->egl_display, EGL_NO_SURFACE, EGL_NO_SURFACE, EGL_NO_CONTEXT);
+       }
+     }
+     
+@@ -146,7 +168,10 @@
+     EGLSurface flutter_draw_surface = eglGetCurrentSurface(EGL_DRAW);
+     EGLSurface flutter_read_surface = eglGetCurrentSurface(EGL_READ);
+     
+-    if (flutter_display != EGL_NO_DISPLAY && flutter_context != EGL_NO_CONTEXT) {
++    if (flutter_display == EGL_NO_DISPLAY) {
++      flutter_display = video_output_find_display();
++    }
++    if (flutter_display != EGL_NO_DISPLAY) {
+       self->egl_display = flutter_display;
+       
+       // Bind OpenGL ES API (Flutter uses OpenGL ES on Linux)
+@@ -156,7 +181,18 @@
+       EGLConfig config = NULL;
+       EGLint config_id = 0;
+       
+-      if (eglQueryContext(self->egl_display, flutter_context, EGL_CONFIG_ID, &config_id)) {
++      if (flutter_context == EGL_NO_CONTEXT) {
++        // The same wishes as Flutter, so the same answer.
++        EGLint num_configs = 0;
++        EGLint config_attribs[] = {
++            EGL_RED_SIZE,   8, EGL_GREEN_SIZE,   8, EGL_BLUE_SIZE,  8,
++            EGL_ALPHA_SIZE, 8, EGL_DEPTH_SIZE,   8, EGL_STENCIL_SIZE, 8,
++            EGL_NONE,
++        };
++        if (!eglChooseConfig(self->egl_display, config_attribs, &config, 1, &num_configs) || num_configs == 0) {
++          config = NULL;
++        }
++      } else if (eglQueryContext(self->egl_display, flutter_context, EGL_CONFIG_ID, &config_id)) {
+         g_print("media_kit: VideoOutput: Flutter's EGL config ID: %d\n", config_id);
+         
+         // Get Flutter's exact config

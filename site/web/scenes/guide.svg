@@ -1,0 +1,17 @@
+<svg class="scene guide" viewBox="0 0 760 438" role="img" aria-label="La grille des programmes : la sélection passe d’un programme à l’autre pendant que le trait de l’heure avance.">
+  <rect class="c-panel" width="760" height="438" rx="14"/>
+  <g class="t-mid c-soft"><text x="196" y="44">20:00</text><text x="386" y="44">20:30</text><text x="576" y="44">21:00</text></g>
+  <g class="t-mid"><text x="28" y="101">Sommets</text><text x="28" y="173">Océans</text><text x="28" y="245">Scène</text><text x="28" y="317">Atelier</text><text x="28" y="389">Le Fil</text></g>
+  <g class="c-raised">
+    <rect x="160" y="66" width="206" height="60" rx="7"/><rect x="372" y="66" width="364" height="60" rx="7"/>
+    <rect x="160" y="138" width="110" height="60" rx="7"/><rect x="276" y="138" width="460" height="60" rx="7"/>
+    <rect x="160" y="210" width="300" height="60" rx="7"/><rect x="466" y="210" width="270" height="60" rx="7"/>
+    <rect x="160" y="282" width="164" height="60" rx="7"/><rect x="330" y="282" width="180" height="60" rx="7"/><rect x="516" y="282" width="220" height="60" rx="7"/>
+    <rect x="160" y="354" width="240" height="60" rx="7"/><rect x="406" y="354" width="330" height="60" rx="7"/>
+  </g>
+  <g class="t-mid c-soft"><text x="176" y="102">Avant la neige</text><text x="388" y="102">La traversée</text><text x="176" y="174">Journal</text><text x="292" y="174">Les abysses</text><text x="176" y="246">Répétition générale</text><text x="482" y="246">Concert</text><text x="176" y="318">Le bois</text><text x="346" y="318">Le cuir</text><text x="532" y="318">La terre</text><text x="176" y="390">Le grand entretien</text><text x="422" y="390">Archives</text></g>
+  <g class="turn-1"><rect class="c-lit" x="372" y="66" width="364" height="60" rx="7"/><text class="t-mid c-dark" x="388" y="102">La traversée</text></g>
+  <g class="turn-2"><rect class="c-lit" x="276" y="138" width="460" height="60" rx="7"/><text class="t-mid c-dark" x="292" y="174">Les abysses</text></g>
+  <g class="turn-3"><rect class="c-lit" x="160" y="210" width="300" height="60" rx="7"/><text class="t-mid c-dark" x="176" y="246">Répétition générale</text></g>
+  <g class="hour"><path class="c-hour" d="M340 60v354"/><circle class="c-coral" cx="340" cy="58" r="6"/></g>
+</svg>

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Alpha
+GenericName=Lecteur TV
+Comment=Chaînes en direct, films et séries de vos abonnements
+Exec=alpha
+Icon=local.alpha.tv
+Categories=AudioVideo;Video;Player;TV;
+Keywords=tv;iptv;m3u;xtream;replay;
+StartupWMClass=local.alpha.tv

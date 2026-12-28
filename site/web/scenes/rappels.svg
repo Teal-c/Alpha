@@ -1,0 +1,11 @@
+<svg class="scene rappels" viewBox="0 0 520 300" role="img" aria-label="Un rappel sonne quelques minutes avant un programme, deux autres attendent leur jour.">
+  <rect class="c-panel" width="520" height="300" rx="14"/>
+  <g class="c-raised"><rect x="24" y="24" width="472" height="96" rx="10"/><rect x="24" y="130" width="472" height="68" rx="10"/><rect x="24" y="208" width="472" height="68" rx="10"/></g>
+  <g class="bell"><path class="c-stroke" d="M48 72h20c-3-3-4-6-4-13a6 6 0 0 0-12 0c0 7-1 10-4 13zM55 77a4 4 0 0 0 6 0"/></g>
+  <text class="t-mid" x="90" y="62">Les abysses, dans 5 min</text>
+  <rect class="c-line" x="90" y="84" width="382" height="7" rx="3.500"/><rect class="c-coral grow" x="90" y="84" width="382" height="7" rx="3.500"/>
+  <path class="c-stroke soft" transform="translate(0 100)" d="M48 72h20c-3-3-4-6-4-13a6 6 0 0 0-12 0c0 7-1 10-4 13zM55 77a4 4 0 0 0 6 0"/>
+  <text class="t-mid" x="90" y="170">La traversée, demain, 20:50</text>
+  <path class="c-stroke soft" transform="translate(0 178)" d="M48 72h20c-3-3-4-6-4-13a6 6 0 0 0-12 0c0 7-1 10-4 13zM55 77a4 4 0 0 0 6 0"/>
+  <text class="t-mid" x="90" y="248">Concert, samedi, 21:10</text>
+</svg>

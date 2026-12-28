@@ -1,0 +1,108 @@
+<svg class="scene menus" viewBox="0 0 1000 560" role="img" aria-label="Visite des menus d’Alpha à la télécommande : le menu principal et l’accueil, la liste des chaînes avec leurs programmes, les commandes de lecture, puis les options.">
+  <defs>
+    <clipPath id="m-screen"><rect x="14" y="14" width="792" height="446" rx="8"/></clipPath>
+    <linearGradient id="m-dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2850"/><stop offset=".55" stop-color="#8a4a72"/><stop offset="1" stop-color="#e58a6e"/></linearGradient>
+    <linearGradient id="m-sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8fae"/><stop offset=".5" stop-color="#17557c"/><stop offset="1" stop-color="#0a1f3c"/></linearGradient>
+    <linearGradient id="m-shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1013" stop-opacity="0"/><stop offset=".6" stop-color="#0e1013" stop-opacity=".86"/><stop offset="1" stop-color="#0e1013" stop-opacity=".96"/></linearGradient>
+    <symbol id="m-search" viewBox="0 0 16 16" overflow="visible"><path d="M1.500 6.500a5 5 0 1 0 10 0a5 5 0 1 0-10 0M10.500 10.500 15 15"/></symbol>
+    <symbol id="m-home" viewBox="0 0 16 16" overflow="visible"><path d="M1.500 8 8 2l6.500 6M3.500 7v7h9V7"/></symbol>
+    <symbol id="m-tv" viewBox="0 0 16 16" overflow="visible"><path d="M1 4.500h14V14H1zM5 1.500l3 3 3-3"/></symbol>
+    <symbol id="m-grid" viewBox="0 0 16 16" overflow="visible"><path d="M2 2h12v12H2zM5 6h6M5 10h4"/></symbol>
+    <symbol id="m-film" viewBox="0 0 16 16" overflow="visible"><path d="M1 3h14v11H1zM1 7h14M5.500 3 4 7M11 3 9.500 7"/></symbol>
+    <symbol id="m-series" viewBox="0 0 16 16" overflow="visible"><path d="M4 1.500h11v9H4zM1 5v9.500h10.500"/></symbol>
+    <symbol id="m-list" viewBox="0 0 16 16" overflow="visible"><path d="M4 2h8v12.500l-4-3-4 3z"/></symbol>
+    <symbol id="m-history" viewBox="0 0 16 16" overflow="visible"><path d="M2 8a6 6 0 1 0 12 0a6 6 0 1 0-12 0M8 4.500V8l2.500 1.500"/></symbol>
+    <symbol id="m-bell" viewBox="0 0 16 16" overflow="visible"><path d="M3 11.500h10l-1.500-2V7a3.500 3.500 0 0 0-7 0v2.500zM6.500 13.500a1.600 1.600 0 0 0 3 0"/></symbol>
+    <symbol id="m-gear" viewBox="0 0 16 16" overflow="visible"><path d="M5 8a3 3 0 1 0 6 0a3 3 0 1 0-6 0M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.500 1.500M11.500 11.500 13 13M13 3l-1.500 1.500M4.500 11.500 3 13"/></symbol>
+    <symbol id="m-sound" viewBox="0 0 16 16" overflow="visible"><path d="M2 6v4h3l4 3V3L5 6zM12 5.500a4 4 0 0 1 0 5"/></symbol>
+    <symbol id="m-volume" viewBox="0 0 16 16" overflow="visible"><path d="M1 6v4h2.500L7 13V3L3.500 6zM9.500 6a3 3 0 0 1 0 4M11.500 4a6 6 0 0 1 0 8"/></symbol>
+    <symbol id="m-text" viewBox="0 0 16 16" overflow="visible"><path d="M1 3h14v10H1zM4 7h4M10.500 7H12M4 10h2M8.500 10H12"/></symbol>
+    <symbol id="m-frame" viewBox="0 0 16 16" overflow="visible"><path d="M1 3h14v10H1zM4 8V6h2M12 8v2h-2"/></symbol>
+    <symbol id="m-star" viewBox="0 0 16 16" overflow="visible"><path d="M8 1.500l2 4.300 4.700.600-3.500 3.200.900 4.700L8 12l-4.100 2.300.900-4.700L1.300 6.400 6 5.800z"/></symbol>
+    <symbol id="m-moon" viewBox="0 0 16 16" overflow="visible"><path d="M13.500 10A6 6 0 0 1 6 2.500a6 6 0 1 0 7.500 7.500z"/></symbol>
+    <symbol id="m-peaks" viewBox="0 0 792 446" preserveAspectRatio="xMidYMid slice">
+      <rect width="792" height="446" fill="url(#m-dusk)"/><circle cx="560" cy="180" r="56" fill="#f6c48a"/>
+      <path d="M0 316 136 196l90 80 120-130 150 150 90-70 206 130v90H0z" fill="#553256"/><path d="M0 366 126 276l110 70 140-110 170 130 110-60 136 80v80H0z" fill="#2b1d3d"/>
+    </symbol>
+  </defs>
+  <rect class="c-line" width="820" height="474" rx="18"/>
+  <rect class="c-ground" x="3" y="3" width="814" height="468" rx="15"/>
+  <g clip-path="url(#m-screen)">
+    <use href="#m-peaks" x="14" y="14" width="792" height="446"/>
+    <g class="m-second">
+      <rect x="14" y="14" width="792" height="446" fill="url(#m-sea)"/>
+      <path d="M180 14 60 330h120L260 14zM420 14 380 300h110l10-286zM640 14l60 270h90L710 14z" fill="#bfe6ef" opacity=".12"/>
+      <g class="drift" fill="#0b2a48"><path d="M300 170q46-34 104 0l26-18v36l-26-18q-58 34-104 0z"/><path d="M470 118q28-20 62 0l16-11v22l-16-11q-34 20-62 0z"/><path d="M560 196q28-20 62 0l16-11v22l-16-11q-34 20-62 0z"/></g>
+      <path d="M14 460v-70q60-46 130-14t150-20 160 26 170-34 182 30v82z" fill="#071629"/>
+    </g>
+
+    <g class="m-home">
+      <rect class="c-ground" x="14" y="14" width="792" height="446"/>
+      <g class="m-page">
+        <use href="#m-peaks" x="222" y="30" width="282" height="158"/>
+        <rect class="m-focus" x="219" y="27" width="288" height="164" rx="5"/>
+        <text class="c-soft" x="526" y="54">12  Sommets</text>
+        <text class="t-title" x="526" y="88">La traversée</text>
+        <text class="c-soft" x="526" y="114">20:50 à 22:40</text>
+        <text class="c-soft t-name" x="222" y="222">Favoris</text>
+        <g><rect class="c-raised" x="222" y="234" width="134" height="76" rx="7"/><circle cx="289" cy="267" r="15" fill="#e3cd6b"/><rect class="c-line" x="230" y="299" width="118" height="3" rx="1.500"/><rect class="c-coral" x="230" y="299" width="70" height="3" rx="1.500"/><rect class="c-raised" x="368" y="234" width="134" height="76" rx="7"/><circle cx="435" cy="267" r="15" fill="#6fb7d6"/><rect class="c-line" x="376" y="299" width="118" height="3" rx="1.500"/><rect class="c-coral" x="376" y="299" width="30" height="3" rx="1.500"/><rect class="c-raised" x="514" y="234" width="134" height="76" rx="7"/><circle cx="581" cy="267" r="15" fill="#e59ab5"/><rect class="c-line" x="522" y="299" width="118" height="3" rx="1.500"/><rect class="c-coral" x="522" y="299" width="48" height="3" rx="1.500"/><rect class="c-raised" x="660" y="234" width="134" height="76" rx="7"/><circle cx="727" cy="267" r="15" fill="#8fcf9b"/><rect class="c-line" x="668" y="299" width="118" height="3" rx="1.500"/><rect class="c-coral" x="668" y="299" width="88" height="3" rx="1.500"/><rect class="c-raised" x="806" y="234" width="134" height="76" rx="7"/><circle cx="873" cy="267" r="15" fill="#b9a5ee"/><rect class="c-line" x="814" y="299" width="118" height="3" rx="1.500"/><rect class="c-coral" x="814" y="299" width="18" height="3" rx="1.500"/></g>
+        <text class="c-soft t-name" x="222" y="344">Derniers films ajoutés</text>
+        <g><rect x="222" y="356" width="92" height="138" rx="7" fill="#8a4a72"/><path d="M222 460v-34l46-22 46 30V460z" fill="#0e1013" opacity=".35"/><rect x="326" y="356" width="92" height="138" rx="7" fill="#2f6f86"/><path d="M326 460v-52l46-22 46 30V460z" fill="#0e1013" opacity=".35"/><rect x="430" y="356" width="92" height="138" rx="7" fill="#a8683f"/><path d="M430 460v-26l46-22 46 30V460z" fill="#0e1013" opacity=".35"/><rect x="534" y="356" width="92" height="138" rx="7" fill="#3f5fa0"/><path d="M534 460v-60l46-22 46 30V460z" fill="#0e1013" opacity=".35"/><rect x="638" y="356" width="92" height="138" rx="7" fill="#6b8a4a"/><path d="M638 460v-40l46-22 46 30V460z" fill="#0e1013" opacity=".35"/><rect x="742" y="356" width="92" height="138" rx="7" fill="#7a3f4f"/><path d="M742 460v-30l46-22 46 30V460z" fill="#0e1013" opacity=".35"/><rect x="846" y="356" width="92" height="138" rx="7" fill="#4a5a78"/><path d="M846 460v-48l46-22 46 30V460z" fill="#0e1013" opacity=".35"/></g>
+      </g>
+      <rect class="c-panel m-menu" x="14" y="14" width="186" height="446"/>
+      <g><use class="i soft" href="#m-search" x="29" y="30" width="16" height="16"/><use class="i soft" href="#m-home" x="29" y="73" width="16" height="16"/><use class="i soft" href="#m-tv" x="29" y="116" width="16" height="16"/><use class="i soft" href="#m-grid" x="29" y="159" width="16" height="16"/><use class="i soft" href="#m-film" x="29" y="202" width="16" height="16"/><use class="i soft" href="#m-series" x="29" y="245" width="16" height="16"/><use class="i soft" href="#m-list" x="29" y="288" width="16" height="16"/><use class="i soft" href="#m-history" x="29" y="331" width="16" height="16"/><use class="i soft" href="#m-bell" x="29" y="374" width="16" height="16"/><use class="i soft" href="#m-gear" x="29" y="417" width="16" height="16"/></g>
+      <g class="m-labels"><text x="58" y="44">Rechercher</text><text x="58" y="87">Accueil</text><text x="58" y="130">TV</text><text x="58" y="173">Programme</text><text x="58" y="216">Films</text><text x="58" y="259">Séries</text><text x="58" y="302">Ma liste</text><text x="58" y="345">Historique</text><text x="58" y="388">Rappels</text><text x="58" y="431">Réglages</text></g>
+      <g class="m-item m-item-1"><rect class="c-lit" x="21" y="20" width="172" height="36" rx="7"/><use class="i dark" href="#m-search" x="29" y="30" width="16" height="16"/><text class="c-dark" x="58" y="44">Rechercher</text></g>
+      <g class="m-item m-item-2"><rect class="c-lit" x="21" y="63" width="172" height="36" rx="7"/><use class="i dark" href="#m-home" x="29" y="73" width="16" height="16"/><text class="c-dark" x="58" y="87">Accueil</text></g>
+    </g>
+
+    <g class="m-pane">
+      <rect class="c-ground" x="14" y="14" width="350" height="446" opacity=".95"/><rect class="c-panel" x="364" y="14" width="226" height="446" opacity=".95"/>
+      <path class="i coral" d="M36 36l-6 6 6 6"/><text class="t-name" x="48" y="48">Toutes les chaînes</text><text class="c-soft" x="300" y="48">21:35</text>
+      <text class="t-name" x="382" y="48">Aujourd’hui</text>
+      <g><text class="c-soft" x="38" y="106">12</text><rect class="c-raised" x="72" y="80" width="42" height="42" rx="7"/><text class="t-key" x="93" y="107">S</text><text class="t-name c-now" x="130" y="95">Sommets</text><text class="c-soft t-low" x="130" y="115">La traversée</text><rect class="c-line" x="130" y="123" width="200" height="3" rx="1.500"/><rect class="c-soft" x="130" y="123" width="120" height="3" rx="1.500"/><text class="c-soft" x="38" y="182">13</text><rect class="c-raised" x="72" y="156" width="42" height="42" rx="7"/><text class="t-key" x="93" y="183">O</text><text class="t-name" x="130" y="171">Océans</text><text class="c-soft t-low" x="130" y="191">Les abysses</text><rect class="c-line" x="130" y="199" width="200" height="3" rx="1.500"/><rect class="c-soft" x="130" y="199" width="50" height="3" rx="1.500"/><text class="c-soft" x="38" y="258">14</text><rect class="c-raised" x="72" y="232" width="42" height="42" rx="7"/><text class="t-key" x="93" y="259">N</text><text class="t-name" x="130" y="247">Scène</text><text class="c-soft t-low" x="130" y="267">Concert</text><rect class="c-line" x="130" y="275" width="200" height="3" rx="1.500"/><rect class="c-soft" x="130" y="275" width="80" height="3" rx="1.500"/><text class="c-soft" x="38" y="334">15</text><rect class="c-raised" x="72" y="308" width="42" height="42" rx="7"/><text class="t-key" x="93" y="335">A</text><text class="t-name" x="130" y="323">Atelier</text><text class="c-soft t-low" x="130" y="343">Le bois</text><rect class="c-line" x="130" y="351" width="200" height="3" rx="1.500"/><rect class="c-soft" x="130" y="351" width="150" height="3" rx="1.500"/><text class="c-soft" x="38" y="410">16</text><rect class="c-raised" x="72" y="384" width="42" height="42" rx="7"/><text class="t-key" x="93" y="411">F</text><text class="t-name" x="130" y="399">Le Fil</text><text class="c-soft t-low" x="130" y="419">Le grand entretien</text><rect class="c-line" x="130" y="427" width="200" height="3" rx="1.500"/><rect class="c-soft" x="130" y="427" width="30" height="3" rx="1.500"/></g>
+      <g class="m-item m-row-1"><rect class="c-lit" x="24" y="66" width="322" height="70" rx="8"/><text class="c-dark" x="38" y="106">12</text><rect class="c-raised" x="72" y="80" width="42" height="42" rx="7"/><text class="t-key" x="93" y="107">S</text><text class="c-dark t-name" x="130" y="95">Sommets</text><text class="c-dark t-low" x="130" y="115">La traversée</text><rect class="c-shade" x="130" y="123" width="200" height="3" rx="1.500"/><rect class="c-coral" x="130" y="123" width="120" height="3" rx="1.500"/></g>
+      <g class="m-item m-row-2"><rect class="c-lit" x="24" y="142" width="322" height="70" rx="8"/><text class="c-dark" x="38" y="182">13</text><rect class="c-raised" x="72" y="156" width="42" height="42" rx="7"/><text class="t-key" x="93" y="183">O</text><text class="c-dark t-name" x="130" y="171">Océans</text><text class="c-dark t-low" x="130" y="191">Les abysses</text><rect class="c-shade" x="130" y="199" width="200" height="3" rx="1.500"/><rect class="c-coral" x="130" y="199" width="50" height="3" rx="1.500"/></g>
+      <g class="m-item m-row-1"><text class="t-low c-soft" x="382" y="92">18:10</text><text class="c-soft" x="382" y="113">Avant la neige</text><text class="t-low c-soft" x="382" y="150">19:40</text><text class="c-soft" x="382" y="171">Le refuge</text><text class="t-low c-now" x="382" y="208">20:50</text><text class="t-name c-now" x="382" y="229">La traversée</text><text class="t-low c-soft" x="382" y="266">22:40</text><text x="382" y="287">Nuit polaire</text><text class="t-low c-soft" x="382" y="324">23:30</text><text x="382" y="345">Archives</text></g>
+      <g class="m-item m-row-2"><text class="t-low c-soft" x="382" y="92">19:00</text><text class="c-soft" x="382" y="113">Le récif</text><text class="t-low c-soft" x="382" y="150">20:00</text><text class="c-soft" x="382" y="171">Marées</text><text class="t-low c-now" x="382" y="208">21:10</text><text class="t-name c-now" x="382" y="229">Les abysses</text><text class="t-low c-soft" x="382" y="266">22:30</text><text x="382" y="287">Le grand bleu</text><text class="t-low c-soft" x="382" y="324">23:40</text><text x="382" y="345">Phares</text></g>
+    </g>
+
+    <g class="m-banner">
+      <rect x="14" y="180" width="792" height="280" fill="url(#m-shade)"/>
+      <rect class="c-raised" x="46" y="276" width="54" height="54" rx="8"/><text class="t-letter" x="73" y="311">O</text>
+      <text class="t-title" x="118" y="298">Les abysses</text><text class="c-soft" x="118" y="324">21:10 à 22:30</text><text x="244" y="324">13  Océans</text>
+      <text x="730" y="324">21:35</text>
+      <rect class="c-line" x="46" y="344" width="728" height="4" rx="2"/><rect class="c-coral" x="46" y="344" width="228" height="4" rx="2"/><circle class="c-lit" cx="274" cy="346" r="6"/>
+      <circle class="c-lit" cx="410" cy="388" r="23"/><path class="c-dark-fill" d="M402 378h5v20h-5zM413 378h5v20h-5z"/>
+      <g class="c-white"><path d="M364 380v16l-11-8zM353 380v16l-11-8zM456 380v16l11-8zM467 380v16l11-8zM310 380v16l-11-8zM295 380h3v16h-3zM510 380v16l11-8zM522 380h3v16h-3z"/></g>
+      <path class="i" d="M762 381a8 8 0 1 1-8 8M762 376v10l-6-5z"/>
+      <g class="c-raised"><rect x="46" y="430" width="92" height="60" rx="8"/><rect x="148" y="430" width="92" height="60" rx="8"/><rect x="250" y="430" width="92" height="60" rx="8"/><rect x="352" y="430" width="92" height="60" rx="8"/></g>
+      <g><circle cx="92" cy="456" r="12" fill="#6fb7d6"/><circle cx="194" cy="456" r="12" fill="#e3cd6b"/><circle cx="296" cy="456" r="12" fill="#e59ab5"/><circle cx="398" cy="456" r="12" fill="#8fcf9b"/></g>
+    </g>
+
+    <g class="m-options">
+      <rect x="14" y="250" width="792" height="210" fill="url(#m-shade)"/>
+      <g><use class="i" href="#m-sound" x="74" y="364" width="22" height="22"/><text class="t-low" x="85" y="406">Audio</text><text class="t-low c-now" x="85" y="426">Français</text><use class="i" href="#m-text" x="182" y="364" width="22" height="22"/><text class="t-low" x="193" y="406">Sous-titres</text><text class="t-low c-now" x="193" y="426">Non</text><use class="i" href="#m-frame" x="290" y="364" width="22" height="22"/><text class="t-low" x="301" y="406">Format</text><text class="t-low c-now" x="301" y="426">Entière</text><use class="i" href="#m-star" x="398" y="364" width="22" height="22"/><text class="t-low" x="409" y="406">Favori</text><text class="t-low c-now" x="409" y="426">Oui</text><use class="i" href="#m-volume" x="506" y="364" width="22" height="22"/><text class="t-low" x="517" y="406">Volume</text><text class="t-low c-now" x="517" y="426">80 %</text><use class="i" href="#m-history" x="614" y="364" width="22" height="22"/><text class="t-low" x="625" y="406">Vitesse</text><text class="t-low c-now" x="625" y="426">Normale</text><use class="i" href="#m-moon" x="722" y="364" width="22" height="22"/><text class="t-low" x="733" y="406">Minuterie</text><text class="t-low c-now" x="733" y="426">Non</text></g>
+      <g class="m-item m-option-1"><rect class="c-lit" x="34" y="352" width="102" height="86" rx="9"/><use class="i dark" href="#m-sound" x="74" y="364" width="22" height="22"/><text class="t-low c-dark" x="85" y="406">Audio</text><text class="t-low c-dark" x="85" y="426">Français</text></g>
+      <g class="m-item m-option-2"><rect class="c-lit" x="142" y="352" width="102" height="86" rx="9"/><use class="i dark" href="#m-text" x="182" y="364" width="22" height="22"/><text class="t-low c-dark" x="193" y="406">Sous-titres</text><text class="t-low c-dark" x="193" y="426">Non</text></g>
+      <g class="m-item m-option-3"><rect class="c-lit" x="250" y="352" width="102" height="86" rx="9"/><use class="i dark" href="#m-frame" x="290" y="364" width="22" height="22"/><text class="t-low c-dark" x="301" y="406">Format</text><text class="t-low c-dark" x="301" y="426">Entière</text></g>
+    </g>
+  </g>
+  <path class="c-line" d="M270 474h280l20 22H250z"/>
+  <g class="m-steps">
+    <rect class="c-coral m-mark" x="50" y="550" width="100" height="4" rx="2"/>
+    <text class="m-step m-step-1" x="100" y="536">Accueil</text><text class="m-step m-step-2" x="306" y="536">Chaînes</text><text class="m-step m-step-3" x="512" y="536">Lecture</text><text class="m-step m-step-4" x="718" y="536">Options</text>
+  </g>
+  <g>
+    <rect class="c-panel" x="872" y="60" width="116" height="410" rx="42"/>
+    <circle class="c-raised" cx="930" cy="160" r="46"/>
+    <circle class="key key-left c-coral" cx="899" cy="160" r="15"/>
+    <circle class="key key-right c-coral" cx="961" cy="160" r="15"/>
+    <circle class="key key-down c-coral" cx="930" cy="191" r="15"/>
+    <circle class="key key-ok c-coral" cx="930" cy="160" r="19"/>
+    <path class="c-stroke" d="M922 129l8-8 8 8M922 191l8 8 8-8M899 152l-8 8 8 8M961 152l8 8-8 8"/>
+    <text class="t-key" x="930" y="166">OK</text>
+    <g class="c-raised"><circle cx="903" cy="246" r="16"/><circle cx="957" cy="246" r="16"/><rect x="887" y="286" width="32" height="76" rx="16"/><rect x="941" y="286" width="32" height="76" rx="16"/><circle cx="930" cy="404" r="16"/></g>
+    <path class="c-stroke" d="M909 246h-12M902 240l-6 6 6 6M949 249l8-8 8 8v5h-16zM903 306v12M897 312h12M897 342h12M951 312h12M957 306v12M951 342h12M926 397v14M934 397v14"/>
+  </g>
+</svg>

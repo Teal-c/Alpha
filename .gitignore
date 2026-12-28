@@ -1,0 +1,30 @@
+# Outils portables, paquets et essais
+/outils/
+
+# Construction
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+node_modules/
+
+# Données : sources, identifiants, comptes
+/app/donnees/
+/site/data/
+*.sqlite
+*.sqlite-*
+*.m3u
+*.m3u8
+!/app/test/**/*.m3u
+
+# Clés et réglages personnels
+.claude/settings.local.json
+CLAUDE.local.md
+/cles/
+/publication.conf
+.env
+.env.*
+!.env.example
+*.pem
+*.jks
+*.asc

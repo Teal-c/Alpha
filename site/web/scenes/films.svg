@@ -1,0 +1,20 @@
+<svg class="scene films" viewBox="0 0 760 430" role="img" aria-label="Un mur d’affiches : la sélection avance d’un film à l’autre, avec sa note et la reprise en cours.">
+  <rect class="c-panel" width="760" height="430" rx="14"/>
+  <g transform="translate(28 28)">
+    <g><rect width="128" height="178" rx="8" fill="#2a2850"/><circle cx="64" cy="76" r="34" fill="#f6c48a"/><path d="M0 130l40-34 30 24 58-44v102H0z" fill="#553256"/></g>
+    <g transform="translate(144 0)"><rect width="128" height="178" rx="8" fill="#7fb4e6"/><path d="M0 116q32-18 64 0t64 0v62H0z" fill="#20496e"/><path d="M52 104l14-60 26 60z" fill="#ece9e4"/></g>
+    <g transform="translate(288 0)"><rect width="128" height="178" rx="8" fill="#e3cd6b"/><circle cx="64" cy="84" r="44" fill="#0e1013"/><circle cx="80" cy="76" r="38" fill="#e3cd6b"/></g>
+    <g transform="translate(432 0)"><rect width="128" height="178" rx="8" fill="#17442f"/><path d="M20 178V84l22-24 22 24v94zM70 178V60l20-26 20 26v118z" fill="#8fcf9b"/></g>
+    <g transform="translate(576 0)"><rect width="128" height="178" rx="8" fill="#e59ab5"/><path d="M64 40l38 54-38 54-38-54z" fill="#5b1f3a"/></g>
+  </g>
+  <g class="t-tag"><g><rect class="c-ground" x="36" y="36" width="42" height="24" rx="5"/><text x="57" y="53">7,8</text></g><g><rect class="c-ground" x="180" y="36" width="42" height="24" rx="5"/><text x="201" y="53">8,1</text></g><g><rect class="c-ground" x="324" y="36" width="42" height="24" rx="5"/><text x="345" y="53">6,9</text></g><g><rect class="c-ground" x="468" y="36" width="42" height="24" rx="5"/><text x="489" y="53">7,2</text></g><g><rect class="c-ground" x="612" y="36" width="42" height="24" rx="5"/><text x="633" y="53">8,4</text></g></g>
+  <rect class="frame" x="24" y="24" width="136" height="186" rx="11"/>
+  <text class="t-mid" x="28" y="252">Reprendre</text>
+  <g transform="translate(28 272)">
+    <g><rect width="224" height="126" rx="8" fill="#0c1430"/><path d="M60 126 20 0h50zM130 126 110 0h50z" fill="#b9a5ee" opacity=".6"/><circle cx="172" cy="54" r="16" fill="#e59ab5"/></g>
+    <g transform="translate(240 0)"><rect width="224" height="126" rx="8" fill="#5b1f3a"/><path d="M0 90l70-46 54 40 100-60v102H0z" fill="#e58a6e"/></g>
+    <g transform="translate(480 0)"><rect width="224" height="126" rx="8" fill="#20496e"/><circle cx="112" cy="64" r="34" fill="#7fb4e6"/><path d="M0 104q56-22 112 0t112 0v22H0z" fill="#0e1013" opacity=".5"/></g>
+    <g class="c-ground" opacity=".7"><rect y="118" width="224" height="8"/><rect x="240" y="118" width="224" height="8"/><rect x="480" y="118" width="224" height="8"/></g>
+    <rect class="c-coral seen-film" y="118" width="168" height="8"/><rect class="c-coral" x="240" y="118" width="70" height="8"/><rect class="c-coral" x="480" y="118" width="130" height="8"/>
+  </g>
+</svg>

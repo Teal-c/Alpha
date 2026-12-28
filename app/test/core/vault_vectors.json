@@ -1,0 +1,58 @@
+{
+  "password": "Mot de passe d’essai, été",
+  "dataKey": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "credentials": {
+    "salt": "64Cd5SQnDdRcoY0PNYF8nQ==",
+    "iterations": 600000,
+    "authKey": "Vzy57SnpaUr90bOJsfMdlL+qeWR2f0py1qzE24QinOw=",
+    "wrappedKey": "AdPq6Z5ryMM80fjbC1H8aaPw4K7JJtnf8DSVk0wCYqXVX5Yz1k6gJFywJBWiW9c+XyEuPt3/O4IF683w"
+  },
+  "collection": "source",
+  "key": "abc/é",
+  "value": {
+    "name": "Été",
+    "n": 1.5,
+    "list": [
+      1,
+      "deux",
+      null
+    ]
+  },
+  "item": {
+    "id": "b89f6c517e591d140e1c8d0113ab597c",
+    "data": "JoW5RHbFdlTx0lA5HL3D2Q7Af1cEnwxFCzReCZMLlRULxSXEpYQJt/orJ+kjY4ROEOmC15ArRusAnUYum/iyvxz8msHSWdq8xVxIjcNUon5Un9Bfjn5p3xwnpfHHp3xkxhKWvuM0LbkbMgQ="
+  }
+}

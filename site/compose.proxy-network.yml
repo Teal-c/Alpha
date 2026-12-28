@@ -1,0 +1,15 @@
+# Optional: attach the app to an existing Docker network of the host's reverse proxy.
+# Usage: docker compose -f compose.yml -f compose.proxy-network.yml up -d   (with PROXY_NETWORK set in .env)
+# The proxy then targets http://<PROXY_ALIAS>:3000 on that network.
+services:
+  app:
+    networks:
+      default:
+      proxy:
+        aliases:
+          - ${PROXY_ALIAS:-alpha}
+
+networks:
+  proxy:
+    external: true
+    name: ${PROXY_NETWORK:?Set PROXY_NETWORK in .env to use compose.proxy-network.yml}

@@ -1,0 +1,17 @@
+<svg class="scene replay" viewBox="0 0 520 300" role="img" aria-label="Une bande de programmes recule du direct jusqu’à un programme de la veille.">
+  <defs><clipPath id="r-window"><rect x="160" y="96" width="200" height="110" rx="10"/></clipPath><clipPath id="r-all"><rect width="520" height="300" rx="14"/></clipPath></defs>
+  <g clip-path="url(#r-all)">
+    <rect class="c-panel" width="520" height="300"/>
+    <g class="strip">
+      <g class="c-raised"><rect x="-260" y="96" width="200" height="110" rx="10"/><rect x="-50" y="96" width="200" height="110" rx="10"/><rect x="160" y="96" width="200" height="110" rx="10"/><rect x="370" y="96" width="200" height="110" rx="10"/></g>
+      <g class="t-mid c-soft"><text x="-240" y="144">Hier, 20:50</text><text x="-240" y="174">Le grand film</text><text x="-30" y="144">13:00</text><text x="-30" y="174">Journal</text><text x="180" y="144">En direct</text><text x="180" y="174">Les abysses</text><text x="390" y="144">22:40</text><text x="390" y="174">Marées</text></g>
+    </g>
+    <g clip-path="url(#r-window)"><g class="strip">
+      <path class="c-lit" d="M-260 96h200v110h-200zM-50 96h200v110H-50zM160 96h200v110H160z"/>
+      <g class="t-mid c-dark"><text x="-240" y="144">Hier, 20:50</text><text x="-240" y="174">Le grand film</text><text x="-30" y="144">13:00</text><text x="-30" y="174">Journal</text><text x="180" y="144">En direct</text><text x="180" y="174">Les abysses</text></g>
+    </g></g>
+    <path class="c-stroke soft" d="M190 252h140"/>
+    <circle class="c-coral live" cx="330" cy="252" r="8"/>
+    <path class="c-stroke" d="M268 40l-16 12 16 12M252 52h22"/>
+  </g>
+</svg>

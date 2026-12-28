@@ -1,0 +1,38 @@
+# Alpha stack. Everything host-specific lives in .env (copy .env.example).
+name: ${COMPOSE_PROJECT_NAME:-alpha}
+
+services:
+  app:
+    image: ${IMAGE:-alpha:dev}
+    build:
+      context: .
+      target: runtime
+    restart: unless-stopped
+    init: true
+    # Run as the host user owning DATA_DIR, whatever the machine.
+    user: "${RUN_UID:-1000}:${RUN_GID:-1000}"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: ${APP_MEM_LIMIT:-256m}
+    environment:
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      TRUST_PROXY_HOPS: ${TRUST_PROXY_HOPS:-0}
+      TMDB_TOKEN: ${TMDB_TOKEN:-}
+      TZ: ${TZ:-UTC}
+    volumes:
+      - ${DATA_DIR:-./data}:/data
+    # Only for this machine: your proxy, with HTTPS, stands in front.
+    ports:
+      - ${LISTEN:-127.0.0.1:3000}:3000
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/healthz').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      start_period: 10s
+      start_interval: 2s
+      retries: 3

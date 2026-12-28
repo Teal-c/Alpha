@@ -1,0 +1,8 @@
+<svg class="scene profils" viewBox="0 0 520 300" role="img" aria-label="Trois profils : l’un est choisi, son code à quatre chiffres se remplit, puis le cadenas s’ouvre.">
+  <rect class="c-panel" width="520" height="300" rx="14"/>
+  <g class="t-face"><circle class="c-coral" cx="124" cy="106" r="46"/><text x="124" y="120" fill="#fff">A</text><circle cx="260" cy="106" r="46" fill="#7fb4e6"/><text class="c-dark" x="260" y="120">L</text><circle cx="396" cy="106" r="46" fill="#8fcf9b"/><text class="c-dark" x="396" y="120">E</text></g>
+  <circle class="ring" cx="396" cy="106" r="54"/>
+  <g fill="none" stroke="#9ba2ac" stroke-width="2.500"><circle cx="203" cy="228" r="11"/><circle cx="241" cy="228" r="11"/><circle cx="279" cy="228" r="11"/><circle cx="317" cy="228" r="11"/></g>
+  <g class="c-lit"><circle class="digit d-1" cx="203" cy="228" r="11"/><circle class="digit d-2" cx="241" cy="228" r="11"/><circle class="digit d-3" cx="279" cy="228" r="11"/><circle class="digit d-4" cx="317" cy="228" r="11"/></g>
+  <path class="c-stroke shackle" d="M376 224v-9a9 9 0 0 1 18 0v9"/><rect class="c-lit" x="370" y="224" width="30" height="22" rx="4"/>
+</svg>
